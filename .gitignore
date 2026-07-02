@@ -1,0 +1,14 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Databases
+implementation/lab.db
+
+# NPM Cache
+implementation/.npm-cache/
+.npm-cache/
+
+# OS files
+.DS_Store
